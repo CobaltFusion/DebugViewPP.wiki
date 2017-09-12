@@ -1,3 +1,4 @@
+```cppp
 class Jan
 {
   std::unique_ptr<Bar> bar;
@@ -11,7 +12,7 @@ public:
   
   void Purr()
   {
-    // use bar, but how do we know Jan didn't trash his bar?
+    // use bar, but can we have a way to check that Jan didn't trash his bar?
   }
 
 private:
@@ -22,3 +23,5 @@ int main()
 {
   Jan jan; // jan owns a bar
 }
+
+```
